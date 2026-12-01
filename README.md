@@ -20,8 +20,11 @@ Webpage-With-Toggleable-Dark-And-Light-Mode-JavaScript/
 ├    ├─ Spec-ops-the-line.jpg
 ├    ├─ clipart-sun-half-19-1041077959.png
 ├    └─ moon.png
+└─Project-Photos                                         # Screenshots of the project deployment on Vercel for easy reference.
+├    ├─ Dark_Mode.png
+├    └─ Light_Mode.png
 ├─ README.md
-├─ index.html                                             # Landing page.
-├─ script.js                                              # Script that manages switching between dark and light modes.
-└─ style.css                                              # Styling for the page.
+├─ index.html                                            # Landing page.
+├─ script.js                                             # Script that manages switching between dark and light modes.
+└─ style.css                                             # Styling for the page.
 ```

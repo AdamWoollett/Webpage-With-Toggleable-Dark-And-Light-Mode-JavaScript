@@ -19,3 +19,6 @@ Webpage-With-Toggleable-Dark-And-Light-Mode-JavaScript/
 ├─ script.js                                             # Script that manages switching between dark and light modes.
 └─ style.css                                             # Styling for the page.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
